@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #121212;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  #game-container {
+    text-align: center;
+  }
+  
+  .menu .subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    color: #bbbbbb;
+  }
+  
+  .buttons button {
+    display: block;
+    width: 200px;
+    margin: 10px auto;
+    padding: 15px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 10px;
+    background: #1e88e5;
+    color: white;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+  }
+  
+  .buttons button:hover {
+    background: #1565c0;
+    transform: scale(1.05);
+  }
+  
